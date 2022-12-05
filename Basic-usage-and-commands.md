@@ -38,7 +38,7 @@ Once you have setup the server based on the guidelines in the [setup](#setup)-pa
 
 ## Adding organisations
 
-Adding organisations happens with the [add-org](#add-org)-command, like described in [setup - setting up the server - create your first organisation]. The command takes the name of the organisation as an argument and is only usable by people with discord server administrator rights or admin level permissions in any organisation created by the bot (see [basic usages - set organisation permissions for user](#SetOrganisationPermissionsForUser)).
+Adding organisations happens with the [add-org](#add-org)-command, like described in [setup - setting up the server - create your first organisation](#CreateYourFirstOrganisation). The command takes the name of the organisation as an argument and is only usable by people with discord server administrator rights or admin level permissions in any organisation created by the bot (see [basic usages - set organisation permissions for user](#SetOrganisationPermissionsForUser)).
 
 Creating an organisation will also create a role and a channel category with the name of the organisation. If a role or a category with the exact name of the organisation exists on the server, the bot will connect that to the added organisation instead, and in the case of channel category, update the rights to the category accordingly.
 
